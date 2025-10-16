@@ -10,7 +10,7 @@
 
             body {
     font-size: 1.6rem;
-    background: rgb(19, 10, 145);
+    background: rgb(25, 165, 79);
 }
 
 
@@ -62,7 +62,7 @@ label {
         border-radius: 1rem;
         border: none;
         outline: none;
-        color: rgb(50, 0, 97);
+        color: rgb(173, 173, 173);
 
     }
 
